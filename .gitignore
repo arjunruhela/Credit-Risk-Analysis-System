@@ -1,0 +1,55 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Streamlit & local databases
+.streamlit/secrets.toml
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated / large data & model artifacts (adjust if tracking small samples)
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*.parquet
+data/raw/*.xlsx
+# Uncomment below if you want to ignore regenerated CSVs or large binaries:
+# data/raw/*.csv
+# !data/raw/sample*.csv
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+
+# Testing, coverage & linting
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Editors & OS junk
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
